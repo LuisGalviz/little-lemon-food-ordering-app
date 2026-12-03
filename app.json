@@ -1,7 +1,10 @@
 {
   "expo": {
-    "name": "little-lemon-food-ordering-app",
+    "name": "Little Lemon",
     "slug": "little-lemon-food-ordering-app",
+    "description": "Little Lemon: menú mediterráneo y perfil personal.",
+    "scheme": "littlelemon",
+    "plugins": ["expo-router"],
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
